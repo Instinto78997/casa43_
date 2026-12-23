@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Casa 43 — Cocina de Autor, Brasa y Coctelería</title>
+  <meta name="description" content="Casa 43 (@casa43_): gastronomía contemporánea, cocina a la brasa, coctelería botánica y reservaciones en línea.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <!-- Barra superior de estado y horario -->
+  <div class="utility-bar" role="region" aria-label="Información de servicio">
+    <div class="container utility-inner">
+      <div class="service-status" id="service-status">
+        <span class="status-indicator" aria-hidden="true"></span>
+        <span id="service-status-text">Verificando horario de servicio</span>
+      </div>
+      <div class="utility-meta">
+        <span>Martes a Domingo · 12:00 – 23:00</span>
+        <span class="meta-sep" aria-hidden="true">/</span>
+        <a href="https://www.instagram.com/casa43_/" target="_blank" rel="noopener noreferrer">@casa43_</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navegación principal -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Casa 43, ir al inicio">
+        <span class="brand-monogram" aria-hidden="true">43</span>
+        <span class="brand-text">
+          <strong>Casa 43</strong>
+          <small>Cocina &amp; Barra</small>
+        </span>
+      </a>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Navegación principal">
+        <a href="#propuesta">Propuesta</a>
+        <a href="#carta">La Carta</a>
+        <a href="#espacios">Espacios</a>
+        <a href="#reservaciones">Contacto</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="shortlist-trigger" id="shortlist-trigger" type="button" aria-label="Ver selección de platillos">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+            <path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/>
+            <rect x="9" y="3" width="6" height="4" rx="1"/>
+            <path d="M9 12h6M9 16h4"/>
+          </svg>
+          <span>Mi Selección</span>
+          <span class="shortlist-count" id="shortlist-count">0</span>
+        </button>
+        <a class="btn btn-primary btn-sm" href="#reservaciones">Reservar Mesa</a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Abrir menú de navegación">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido-principal">
+    <!-- Hero arquitectónico asimétrico -->
+    <section class="hero" id="inicio">
+      <div class="hero-grid">
+        <div class="hero-panel-dark">
+          <div class="hero-copy">
+            <p class="eyebrow">
+              <span class="eyebrow-line" aria-hidden="true"></span>
+              <span>Casa 43 · @casa43_</span>
+            </p>
+            <h1>Gastronomía de <em>brasa</em>, tiempo y detalle.</h1>
+            <p class="hero-lead">
+              Un refugio culinario donde la cocina de producto local dialoga con técnicas de fuego lento, coctelería botánica y una hospitalidad pensada sin prisa.
+            </p>
+            <div class="hero-cta-group">
+              <a class="btn btn-brass" href="#reservaciones">
+                <span>Reservar una mesa</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7"/>
+                </svg>
+              </a>
+              <a class="btn btn-ghost-light" href="#carta">Explorar la carta</a>
+            </div>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <span class="metric-value">43</span>
+              <span class="metric-label">Etiquetas de cava y destilados</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">12:00</span>
+              <span class="metric-label">Servicio continuo mar. a dom.</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">4</span>
+              <span class="metric-label">Ambientes y terraza privada</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-panel-media">
+          <figure class="hero-figure-main">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=85" alt="Salón principal de Casa 43 con iluminación cálida y mesas vestidas" loading="eager">
+            <figcaption>Salón Principal · Servicio de tarde y noche</figcaption>
+          </figure>
+          <div class="hero-subgrid">
+            <article class="bento-media-card">
+              <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80" alt="Corte a la brasa servido con guarnición de estación" loading="eager">
+              <div class="bento-media-overlay">
+                <span>Cocina de Fuego</span>
+                <strong>Cortes y pesca del día</strong>
+              </div>
+            </article>
+            <article class="bento-media-card">
+              <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=700&q=80" alt="Coctel de autor con cítricos y hierbas frescas en barra" loading="eager">
+              <div class="bento-media-overlay">
+                <span>Barra Botánica</span>
+                <strong>Destilados e infusiones</strong>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Propuesta de valor en formato Bento -->
+    <section class="section proposal-section" id="propuesta">
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <p class="eyebrow eyebrow-dark">
+              <span class="eyebrow-line" aria-hidden="true"></span>
+              <span>01 · Filosofía Culinaria</span>
+            </p>
+            <h2>Ingredientes honestos, ejecución contemporánea.</h2>
+          </div>
+          <p class="section-intro">
+            Cada plato nace del respeto por la temporada. Trabajamos con productores cercanos para ofrecer una carta concisa que cambia según la disponibilidad del mercado y la pesca fresca.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card bento-card-featured">
+            <div class="bento-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 2c.5 4-2 6-2 9a4 4 0 0 0 8 0c0-2.5-1.5-4.5-2.5-6-.5 1.5-1.5 2-2 2 .5-2-.5-4-1.5-5z"/>
+                <path d="M5 20h14"/>
+              </svg>
+            </div>
+            <span class="bento-index">01</span>
+            <h3>Fuego de encino y brasa viva</h3>
+            <p>Nuestras cocciones principales reposan sobre madera estacionada para lograr notas ahumadas sutiles sin opacar el sabor natural del ingrediente.</p>
+          </article>
+
+          <article class="bento-card">
+            <div class="bento-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M8 22h8M12 11v11M18 3H6l1 6a5 5 0 0 0 10 0l1-6z"/>
+              </svg>
+            </div>
+            <span class="bento-index">02</span>
+            <h3>Coctelería de estación</h3>
+            <p>Jarabes artesanales, cítricos prensados al momento y una cuidada selección de mezcales, ginebras y vinos de mínima intervención.</p>
+          </article>
+
+          <article class="bento-card">
+            <div class="bento-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="12" r="9"/>
+                <path d="M12 7v5l3 2"/>
+              </svg>
+            </div>
+            <span class="bento-index">03</span>
+            <h3>Servicio sin apresuramientos</h3>
+            <p>Mesas espaciadas, acústica cuidada y atención de sala preparada para recomendar maridajes según el ritmo de su velada.</p>
+          </article>
+
+          <article class="bento-card">
+            <div class="bento-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M3 20h18M5 20V9l7-5 7 5v11"/>
+                <path d="M9 20v-6h6v6"/>
+              </svg>
+            </div>
+            <span class="bento-index">04</span>
+            <h3>Mesa privada y eventos</h3>
+            <p>Menús degustación diseñados a medida para cenas corporativas, celebraciones íntimas y catas guiadas bajo reservación previa.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- La Carta interactiva -->
+    <section class="section menu-section" id="carta">
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <p class="eyebrow eyebrow-dark">
+              <span class="eyebrow-line" aria-hidden="true"></span>
+              <span>02 · Menú de Temporada</span>
+            </p>
+            <h2>La Carta de Casa 43</h2>
+          </div>
+          <p class="section-intro">
+            Explore nuestras especialidades por categoría o filtre según preferencias alimentarias. Puede añadir platillos a su selección para incluirlos en su reservación.
+          </p>
+        </div>
+
+        <div class="menu-controls" role="region" aria-label="Filtros del menú">
+          <div class="category-tabs" id="category-tabs" role="tablist" aria-label="Categorías del menú">
+            <!-- Generado dinámicamente desde JS -->
+          </div>
+
+          <div class="menu-filters-row">
+            <div class="diet-filters" id="diet-filters" role="group" aria-label="Filtrar por característica">
+              <button class="filter-chip is-active" type="button" data-filter="todos">Todos</button>
+              <button class="filter-chip" type="button" data-filter="firma">Firma de la casa</button>
+              <button class="filter-chip" type="button" data-filter="vegetariano">Vegetariano</button>
+              <button class="filter-chip" type="button" data-filter="sin-gluten">Sin gluten</button>
+            </div>
+
+            <div class="search-box">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                <circle cx="11" cy="11" r="7"/>
+                <path d="M21 21l-4.35-4.35"/>
+              </svg>
+              <label class="sr-only" for="menu-search">Buscar platillo o ingrediente</label>
+              <input type="search" id="menu-search" placeholder="Buscar por platillo o ingrediente...">
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-grid" id="menu-grid" aria-live="polite">
+          <!-- Generado dinámicamente desde JS -->
+        </div>
+
+        <div class="menu-empty is-hidden" id="menu-empty">
+          <p>No encontramos platillos que coincidan con su búsqueda actual.</p>
+          <button class="btn btn-outline-dark btn-sm" id="reset-filters-btn" type="button">Restablecer filtros</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Espacios y Ambientes -->
+    <section class="section spaces-section" id="espacios">
+      <div class="container">
+        <div class="spaces-shell">
+          <div class="spaces-info">
+            <p class="eyebrow eyebrow-light">
+              <span class="eyebrow-line" aria-hidden="true"></span>
+              <span>03 · Arquitectura &amp; Atmósfera</span>
+            </p>
+            <h2>Cuatro espacios para cada ocasión.</h2>
+            <p class="spaces-lead">
+              Seleccione el ambiente que mejor se adapte a su visita. Al momento de reservar podrá indicar su preferencia de zona.
+            </p>
+
+            <div class="space-selector" id="space-selector" role="tablist" aria-label="Espacios del restaurante">
+              <!-- Generado dinámicamente desde JS -->
+            </div>
+
+            <div class="space-details" id="space-details">
+              <!-- Generado dinámicamente desde JS -->
+            </div>
+          </div>
+
+          <div class="spaces-visual">
+            <figure class="space-figure">
+              <img id="space-image" src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1000&q=85" alt="Salón Principal de Casa 43">
+              <div class="space-badge" id="space-capacity-badge">Capacidad: 40 comensales</div>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reservaciones y Contacto -->
+    <section class="section reservation-section" id="reservaciones">
+      <div class="container">
+        <div class="reservation-layout">
+          <aside class="contact-column">
+            <p class="eyebrow eyebrow-dark">
+              <span class="eyebrow-line" aria-hidden="true"></span>
+              <span>04 · Hospitalidad Directa</span>
+            </p>
+            <h2>Reserve su mesa o coordine un evento.</h2>
+            <p class="contact-lead">
+              Recomendamos reservar con al menos 24 horas de anticipación para cenas de jueves a sábado. Para grupos mayores a 8 personas, nuestro equipo confirmará disponibilidad de inmediato.
+            </p>
+
+            <dl class="contact-list">
+              <div class="contact-item">
+                <dt>Instagram Oficial</dt>
+                <dd>
+                  <a href="https://www.instagram.com/casa43_/" target="_blank" rel="noopener noreferrer">@casa43_</a>
+                  <span class="contact-note">Actualizaciones de menú, eventos y mensajes directos</span>
+                </dd>
+              </div>
+              <div class="contact-item">
+                <dt>Horarios de Cocina</dt>
+                <dd>
+                  <span>Martes a Sábado: 12:00 – 23:00</span>
+                  <span>Domingo: 12:00 – 19:00 · Lunes cerrado</span>
+                </dd>
+              </div>
+              <div class="contact-item">
+                <dt>Atención de Sala &amp; Eventos</dt>
+                <dd>
+                  <button class="copy-btn" type="button" data-copy="reservas@casa43.com">
+                    <span>reservas@casa43.com</span>
+                    <small>Copiar correo</small>
+                  </button>
+                </dd>
+              </div>
+              <div class="contact-item">
+                <dt>Tolerancia de Reserva</dt>
+                <dd>
+                  <span>15 minutos sobre la hora confirmada</span>
+                  <span class="contact-note">Vestimenta casual elegante</span>
+                </dd>
+              </div>
+            </dl>
+          </aside>
+
+          <div class="form-column">
+            <div class="reservation-card">
+              <div class="reservation-card-head">
+                <div>
+                  <span class="form-kicker">Solicitud de Mesa</span>
+                  <h3>Confirmación en línea</h3>
+                </div>
+                <span class="form-step-tag">Sin cargos previos</span>
+              </div>
+
+              <form id="reservation-form" novalidate>
+                <div class="form-grid-2">
+                  <div class="field">
+                    <label for="res-date">Fecha</label>
+                    <input type="date" id="res-date" name="date" required>
+                    <span class="field-error" id="err-date"></span>
+                  </div>
+
+                  <div class="field">
+                    <label for="res-guests">Comensales</label>
+                    <div class="stepper">
+                      <button type="button" id="guests-dec" aria-label="Disminuir comensales">−</button>
+                      <input type="number" id="res-guests" name="guests" min="1" max="18" value="2" readonly aria-live="polite">
+                      <button type="button" id="guests-inc" aria-label="Aumentar comensales">+</button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label>Horario disponible</label>
+                  <div class="time-slots" id="time-slots" role="radiogroup" aria-label="Seleccionar horario">
+                    <!-- Generado dinámicamente desde JS -->
+                  </div>
+                  <input type="hidden" id="res-time" name="time" required>
+                  <span class="field-error" id="err-time"></span>
+                </div>
+
+                <div class="form-grid-2">
+                  <div class="field">
+                    <label for="res-zone">Zona preferida</label>
+                    <select id="res-zone" name="zone">
+                      <option value="Salón Principal">Salón Principal</option>
+                      <option value="Terraza Jardín">Terraza Jardín</option>
+                      <option value="Barra de Coctelería">Barra de Coctelería</option>
+                      <option value="Mesa Privada">Mesa Privada</option>
+                    </select>
+                  </div>
+
+                  <div class="field">
+                    <label for="res-occasion">Ocasión</label>
+                    <select id="res-occasion" name="occasion">
+                      <option value="Cena / Almuerzo">Cena / Almuerzo</option>
+                      <option value="Aniversario">Aniversario</option>
+                      <option value="Reunión ejecutiva">Reunión ejecutiva</option>
+                      <option value="Celebración familiar">Celebración familiar</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="form-grid-2">
+                  <div class="field">
+                    <label for="res-name">Nombre completo</label>
+                    <input type="text" id="res-name" name="name" placeholder="Ej. Alejandro Morales" autocomplete="name" required>
+                    <span class="field-error" id="err-name"></span>
+                  </div>
+
+                  <div class="field">
+                    <label for="res-phone">Teléfono / WhatsApp</label>
+                    <input type="tel" id="res-phone" name="phone" placeholder="Ej. +502 5555 0143" autocomplete="tel" required>
+                    <span class="field-error" id="err-phone"></span>
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="res-notes">Alergias, restricciones o notas especiales (opcional)</label>
+                  <textarea id="res-notes" name="notes" rows="2" placeholder="Indique si requiere silla infantil, menú sin gluten o detalle especial..."></textarea>
+                </div>
+
+                <div class="shortlist-attach is-hidden" id="shortlist-attach">
+                  <div class="shortlist-attach-head">
+                    <span>Platillos preseleccionados (<strong id="attach-count">0</strong>)</span>
+                    <button type="button" id="view-shortlist-inline">Editar</button>
+                  </div>
+                  <p class="shortlist-attach-note">Se adjuntarán como referencia para su mesa al confirmar.</p>
+                </div>
+
+                <button class="btn btn-primary btn-full" type="submit">
+                  <span>Confirmar Solicitud de Reserva</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                    <path d="M5 12h14M13 5l7 7-7 7"/>
+                  </svg>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand">
+            <span class="brand-monogram" aria-hidden="true">43</span>
+            <span class="brand-text">
+              <strong>Casa 43</strong>
+              <small>Cocina &amp; Barra</small>
+            </span>
+          </div>
+          <p class="footer-desc">Cocina de autor a la brasa, coctelería botánica y hospitalidad contemporánea.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navegación</h4>
+          <ul>
+            <li><a href="#propuesta">Filosofía</a></li>
+            <li><a href="#carta">La Carta</a></li>
+            <li><a href="#espacios">Espacios</a></li>
+            <li><a href="#reservaciones">Reservaciones</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Horarios</h4>
+          <ul>
+            <li>Mar – Sáb: 12:00 – 23:00</li>
+            <li>Domingo: 12:00 – 19:00</li>
+            <li>Lunes: Cerrado por descanso</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Comunidad</h4>
+          <ul>
+            <li><a href="https://www.instagram.com/casa43_/" target="_blank" rel="noopener noreferrer">Instagram (@casa43_)</a></li>
+            <li><a href="#reservaciones">Eventos Privados</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="current-year"></span> Casa 43. Todos los derechos reservados.</span>
+        <a href="#inicio">Volver arriba</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Panel lateral: Selección de platillos -->
+  <aside class="drawer" id="shortlist-drawer" aria-hidden="true" aria-labelledby="drawer-title">
+    <div class="drawer-backdrop" id="drawer-backdrop"></div>
+    <div class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+      <div class="drawer-head">
+        <div>
+          <span class="drawer-kicker">Pre-selección de mesa</span>
+          <h3 id="drawer-title">Su Selección</h3>
+        </div>
+        <button class="icon-close" id="drawer-close" type="button" aria-label="Cerrar panel">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="drawer-body" id="drawer-body">
+        <!-- Generado dinámicamente -->
+      </div>
+
+      <div class="drawer-foot">
+        <div class="drawer-total">
+          <span>Estimado de selección</span>
+          <strong id="drawer-total-amount">$0.00</strong>
+        </div>
+        <div class="drawer-actions">
+          <button class="btn btn-outline-dark btn-sm" id="clear-shortlist" type="button">Vaciar</button>
+          <a class="btn btn-primary btn-sm" id="proceed-reserve" href="#reservaciones">Adjuntar a reserva</a>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Modal de Confirmación de Reserva -->
+  <div class="modal" id="confirmation-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-card">
+      <div class="modal-head">
+        <span class="modal-badge">Solicitud Registrada</span>
+        <button class="icon-close" id="modal-close" type="button" aria-label="Cerrar confirmación">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <h3 id="modal-title">Su mesa en Casa 43 está reservada.</h3>
+        <p class="modal-subtitle">Conserve su código de confirmación o compártalo directamente por Instagram DM.</p>
+
+        <div class="ticket-box">
+          <div class="ticket-code-row">
+            <span>Código de reserva</span>
+            <strong id="conf-code">C43-0000</strong>
+          </div>
+          <dl class="ticket-details" id="conf-details">
+            <!-- Generado dinámicamente -->
+          </dl>
+        </div>
+
+        <div class="modal-actions">
+          <button class="btn btn-outline-dark" id="copy-confirmation" type="button">Copiar resumen</button>
+          <a class="btn btn-primary" href="https://www.instagram.com/casa43_/" target="_blank" rel="noopener noreferrer">Enviar por Instagram (@casa43_)</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Notificación Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
